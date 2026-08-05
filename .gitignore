@@ -1,0 +1,23 @@
+# Rust build artifacts
+/target/
+
+# Backup / editor files
+**/*.rs.bk
+*.swp
+*.swo
+
+# Test archives generated locally (keep create_test_data.py, drop its output)
+test_data/*.zip
+test_data/*.rar
+test_data/*.7z
+
+# Secrets / environment
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
